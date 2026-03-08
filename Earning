@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earn Online - کورس اور کمائی</title>
+</head>
+<body>
+    <h1>آن لائن کمائی کا آسان طریقہ</h1>
+    <p>یہ پلیٹ فارم آپ کو آن لائن کمائی کا موقع دیتا ہے۔ آپ کورس سیکھ کر یا سروس دے کر پیسے کما سکتے ہیں۔</p>
+
+    <h2>ہم کیا پیش کرتے ہیں؟</h2>
+    <ul>
+        <li>آن لائن کورسز</li>
+        <li>ڈیجیٹل سروسز</li>
+        <li>کمائی کے آسان طریقے</li>
+    </ul>
+
+    <h2>شروع کیسے کریں؟</h2>
+    <p>پہلے سائن اپ کریں، پھر کورس سیکھیں اور کمائی شروع کریں۔</p>
+
+    <button>سائن اپ کریں</button>
+
+    <footer>
+        <p>© 2026 All Rights Reserved</p>
+    </footer>
+</body>
+</html>
